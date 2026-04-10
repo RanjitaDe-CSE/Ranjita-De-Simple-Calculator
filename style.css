@@ -13,6 +13,7 @@ body {
     border-radius: 15px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.3);
     text-align: center;
+    height: 450px;
     width: 330px;
 }
 
@@ -29,7 +30,9 @@ input, select, button {
     border: 1px solid #ccc;
     
 }
-
+select{
+    text-align: center;
+}
 button {
     background: #007bff;
     color: white;
@@ -39,7 +42,7 @@ button {
 }
 
 button:hover {
-    background: #74ebd5;
+    background: rgb(7, 7, 151);
 }
 
 #num2 {
@@ -53,10 +56,11 @@ button:hover {
 .clear-btn:hover {
     background: #a71d2a;
 }
-/* 📱 Mobile Devices */
+
+
 @media (max-width: 576px) {
     .calculator {
-        width: 90%;
+        width: 100%;
         padding: 20px;
     }
 
@@ -70,16 +74,16 @@ button:hover {
     }
 }
 
-/* 📲 Tablets */
+
 @media (max-width: 768px) {
     .calculator {
-        width: 70%;
+        width: 80%;
     }
 }
 
-/* 💻 Small Laptops */
+
 @media (max-width: 992px) {
     .calculator {
-        width: 50%;
+        width: 60%;
     }
 }
