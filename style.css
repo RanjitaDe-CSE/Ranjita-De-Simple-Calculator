@@ -56,7 +56,7 @@ button:hover {
 /* 📱 Mobile Devices */
 @media (max-width: 576px) {
     .calculator {
-        width: 90%;
+        width: 100%;
         padding: 20px;
     }
 
@@ -73,13 +73,13 @@ button:hover {
 /* 📲 Tablets */
 @media (max-width: 768px) {
     .calculator {
-        width: 70%;
+        width: 80%;
     }
 }
 
 /* 💻 Small Laptops */
 @media (max-width: 992px) {
     .calculator {
-        width: 50%;
+        width: 60%;
     }
 }
